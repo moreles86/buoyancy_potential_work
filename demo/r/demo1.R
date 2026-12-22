@@ -1,22 +1,20 @@
 library(R.matlab)
 
-source("../scripts/buoyancy_potential_work.R")
+source("../../scripts/r/buoyancy_potential_work.R")
 
 #### 1. Upload data ####
 # These Argo profiles were interpolated to a value of -10 m.
 
 iargo <- 3
 
-if (iargo == 1) {
-  filename <- '../demo/data/D5903264_520.mat' # every 2 m
-} else if (iargo == 2) {
-  filename <- '../demo/data/D1900039_112.mat' # every 10 m
-} else {
-  filename <- '../demo/data/D1900044_079.mat' # varies across the profile
-}
+profiles <- c(
+  "D5903264_520.mat", # every 2 m
+  "D1900039_112.mat", # every 10 m
+  "D1900044_079.mat"  # varies across the profile
+)
 
 #### 2. Define variables ####
-mat <- readMat(filename)
+mat <- readMat(paste0("../data/", profiles[iargo]))
 z <- rev(as.vector(mat$z))
 rho <- rev(as.vector(mat$rho))
 

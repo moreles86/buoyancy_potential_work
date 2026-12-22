@@ -4,19 +4,51 @@
 <a href="https://github.com/moreles86/buoyancy_potential_work/blob/main/LICENSE"><img src="https://shields.io/github/license/moreles86/buoyancy_potential_work" alt="License"></a>
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.14531829.svg)](https://doi.org/10.5281/zenodo.14531829)
 
-Script in Matlab, R and Python that computes the Work done by buoyancy required to bring a parcel of water from different depths (zint) to a reference depth (defualt = -10 m). 
-It is considered a resting ocean and that the plot in zint is in hydrostatic equilibrium. 
-The vertical discretization of the vertical profile can be non-equidistant.
+This repository provides Python, MATLAB and R implementations of buoyancy potential work (WB) for ocean density profiles with uniform or irregular depth spacing.
 
-## Demo
-To view the demos, go to the `demo` folder, choose your preferred programming language, and run it.
+## Installation
+
+### Python
+
+Python 3.10 or later is required. To install the published package from PyPI, run
+
+```bash
+python -m pip install buoyancy-potential-work
+```
+
+### MATLAB
+
+[![Download MATLAB toolbox (ZIP)](https://img.shields.io/badge/Download_MATLAB_toolbox-ZIP-0076A8?style=for-the-badge)](/downloads/bpw-matlab.zip?raw=true)
+
+The ZIP includes the toolbox, both MATLAB demos and their data. You can install it without Git or a GitHub account.
+
+1. Click **Download MATLAB toolbox** above and extract the ZIP to a folder you plan to keep.
+2. In MATLAB, open **Home → Set Path → Add Folder**.
+3. Select the extracted folder itself. It contains `+bpw`, `demo1.m` and `demo2.m`.
+4. Click **Save** and **Close**.
+
+#### GSW for Demo 2
+
+[Demo 2](/demo/matlab/demo2.m) computes potential density and instrumental noise from the profile and requires the [TEOS-10 Gibbs SeaWater (GSW) Oceanographic Toolbox](https://www.teos-10.org/software.htm).
+
+## Demos
+
+Run each example from its language directory. Demo 1 uses Argo data. Both versions of Demo 2 read the same [synthetic profile](/demo/data/demo2.csv) at 45° N, 30° W.
+
+| Language | Demo 1 | Demo 2 |
+| --- | --- | --- |
+| Python | [Buoyancy work and fixed-threshold MLD](/demo/python/demo1.ipynb) | [Noise-adapted MLD](/demo/python/demo2.ipynb) |
+| MATLAB | [Buoyancy work and fixed-threshold MLD](/demo/matlab/demo1.m) | [Noise-adapted MLD](/demo/matlab/demo2.m) |
+| R | [Buoyancy work](/demo/r/demo1.R) | |
 
 ## How to cite
 
+If you calculate **buoyancy potential work** (`buoyancy_potential_work`) or estimate mixed layer depth using the **fixed density threshold** (`delta_rho`), please cite **Moreles et al. (2025)**.
+
 > [!IMPORTANT]
-> _If you use this method, please include a reference to the following:_
-> 
-> Moreles, E., Romero, E., Ramos-Musalem, K., and Tenorio-Fernandez, L.: The global ocean mixed layer depth derived from an energy approach based on buoyancy work, Ocean Sci., 21, 2019–2039, https://doi.org/10.5194/os-21-2019-2025, 2025.
+> Moreles, E., Romero, E., Ramos-Musalem, K., and Tenorio-Fernandez, L.: The global ocean mixed layer depth derived from an energy approach based on buoyancy work, Ocean Sci., 21, 2019–2039, [https://doi.org/10.5194/os-21-2019-2025](https://doi.org/10.5194/os-21-2019-2025), 2025.
+
+The manuscript describing **EBM Noise-Adapted** (`noise_adapted`) is currently under review at a scientific journal. In the meantime, please also cite **Moreles et al. (2025)** when using this method.
 
 ## Argo data acknowledgment
 Argo data were collected and made freely available by the International Argo Program and the national programs that contribute to it. ([http://www.argo.ucsd.edu](http://www.argo.ucsd.edu), [http://argo.jcommops.org](http://argo.jcommops.org)). The Argo Program is part of the Global Ocean Observing System.

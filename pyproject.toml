@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "buoyancy-potential-work"
+version = "0.1.0"
+description = "Compute buoyancy potential work and estimate ocean mixed layer depth from density profiles"
+readme = "README.md"
+license = "GPL-3.0-only"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+dynamic = ["dependencies"]
+keywords = ["oceanography", "buoyancy", "mixed layer depth", "TEOS-10"]
+classifiers = [
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Oceanography",
+]
+
+[project.optional-dependencies]
+demo = ["matplotlib", "jupyter", "pandas", "xarray", "netCDF4"]
+
+[project.urls]
+Repository = "https://github.com/moreles86/buoyancy_potential_work"
+Issues = "https://github.com/moreles86/buoyancy_potential_work/issues"
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["scripts/python/src"]
+include = ["buoyancy_potential_work", "buoyancy_potential_work.*"]
+namespaces = false
