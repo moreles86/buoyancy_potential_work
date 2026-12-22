@@ -10,7 +10,7 @@ This repository provides Python, MATLAB and R implementations of buoyancy potent
 
 ### Python
 
-Python 3.10 or later is required. To install the published package from PyPI, run
+Version 0.1.1 requires Python 3.9 or later. To install the published package from PyPI, run
 
 ```bash
 python -m pip install buoyancy-potential-work
