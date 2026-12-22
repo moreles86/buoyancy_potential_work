@@ -1,8 +1,44 @@
+# Python and Jupyter
+__pycache__/
 *.pyc
 *.pyo
-__pycache__
-.ipynb_checkpoints
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+
+# R and RStudio
 .Rhistory
 .Rapp.history
 .RData
+.Ruserdata
+.Rproj.user/
+
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+
+# Downloaded NetCDF profiles
 *.nc
+
+# Local editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
