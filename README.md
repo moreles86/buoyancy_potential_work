@@ -18,14 +18,15 @@ python -m pip install buoyancy-potential-work
 
 ### MATLAB
 
-[![Download MATLAB toolbox (ZIP)](https://img.shields.io/badge/Download_MATLAB_toolbox-ZIP-0076A8?style=for-the-badge)](/downloads/bpw-matlab.zip?raw=true)
+[![Download MATLAB toolbox (ZIP)](https://img.shields.io/badge/Download_MATLAB_toolbox-ZIP-0076A8?style=for-the-badge)](/downloads/bpw-matlab.zip)
 
 The ZIP includes the toolbox, both MATLAB demos and their data. You can install it without Git or a GitHub account.
 
-1. Click **Download MATLAB toolbox** above and extract the ZIP to a folder you plan to keep.
-2. In MATLAB, open **Home → Set Path → Add Folder**.
-3. Select the extracted folder itself. It contains `+bpw`, `demo1.m` and `demo2.m`.
-4. Click **Save** and **Close**.
+1. Click **Download MATLAB toolbox** above to open the ZIP file page on GitHub.
+2. Click **Download raw file** (↓) in the upper right of the file view, then extract the ZIP to a folder you plan to keep.
+3. In MATLAB, open **Home → Set Path → Add Folder**.
+4. Select the extracted folder itself. It contains `+bpw`, `demo1.m` and `demo2.m`.
+5. Click **Save** and **Close**.
 
 #### GSW for Demo 2
 
@@ -43,12 +44,12 @@ Run each example from its language directory. Demo 1 uses Argo data. Both versio
 
 ## How to cite
 
-If you calculate **buoyancy potential work** (`buoyancy_potential_work`) or estimate mixed layer depth using the **fixed density threshold** (`delta_rho`), please cite **Moreles et al. (2025)**.
-
 > [!IMPORTANT]
+> _If you calculate **buoyancy potential work** (`buoyancy_potential_work`) or estimate mixed layer depth using the **fixed density threshold** (`delta_rho`), please cite **Moreles et al. (2025)**._
+>
 > Moreles, E., Romero, E., Ramos-Musalem, K., and Tenorio-Fernandez, L.: The global ocean mixed layer depth derived from an energy approach based on buoyancy work, Ocean Sci., 21, 2019–2039, [https://doi.org/10.5194/os-21-2019-2025](https://doi.org/10.5194/os-21-2019-2025), 2025.
-
-The manuscript describing **EBM Noise-Adapted** (`noise_adapted`) is currently under review at a scientific journal. In the meantime, please also cite **Moreles et al. (2025)** when using this method.
+>
+> _The manuscript describing **EBM Noise-Adapted** (`noise_adapted`) is currently under review at a scientific journal. In the meantime, please also cite **Moreles et al. (2025)** when using this method._
 
 ## Argo data acknowledgment
 Argo data were collected and made freely available by the International Argo Program and the national programs that contribute to it. ([http://www.argo.ucsd.edu](http://www.argo.ucsd.edu), [http://argo.jcommops.org](http://argo.jcommops.org)). The Argo Program is part of the Global Ocean Observing System.
